@@ -2,24 +2,13 @@
 
 > **Read-only archive of released versions of ernestdefoe/kiosk.** Not for installation: use [Packagist](https://packagist.org/packages/ernestdefoe/kiosk) or the [upstream repository](https://github.com/ernestdefoe/kiosk).
 
-**12** versions archived · Latest: [`1.5.2`](https://github.com/flarchive/ernestdefoe-kiosk/tree/archive/v1.5.2) · License: `MIT` · Flarum: `^2.0`
+**0** versions archived · Latest: [`1.5.3`](https://github.com/flarchive/ernestdefoe-kiosk/tree/archive/v1.5.3) · License: `MIT` · Flarum: `^2.0`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| `1.0.0` | 2026-10-30 | `^2.0` | [Browse](https://github.com/flarchive/ernestdefoe-kiosk/tree/archive/v1.0.0) |
-| `1.0.1` | 2026-10-30 | `^2.0` | [Browse](https://github.com/flarchive/ernestdefoe-kiosk/tree/archive/v1.0.1) |
-| `1.1.0` | 2026-10-30 | `^2.0` | [Browse](https://github.com/flarchive/ernestdefoe-kiosk/tree/archive/v1.1.0) |
-| `1.1.1` | 2026-10-30 | `^2.0` | [Browse](https://github.com/flarchive/ernestdefoe-kiosk/tree/archive/v1.1.1) |
-| `1.2.0` | 2026-10-31 | `^2.0` | [Browse](https://github.com/flarchive/ernestdefoe-kiosk/tree/archive/v1.2.0) |
-| `1.3.0` | 2026-10-31 | `^2.0` | [Browse](https://github.com/flarchive/ernestdefoe-kiosk/tree/archive/v1.3.0) |
-| `1.4.0` | 2026-11-19 | `^2.0` | [Browse](https://github.com/flarchive/ernestdefoe-kiosk/tree/archive/v1.4.0) |
-| `1.4.1` | 2026-11-19 | `^2.0` | [Browse](https://github.com/flarchive/ernestdefoe-kiosk/tree/archive/v1.4.1) |
-| `1.4.2` | 2026-11-19 | `^2.0` | [Browse](https://github.com/flarchive/ernestdefoe-kiosk/tree/archive/v1.4.2) |
-| `1.5.0` | 2026-11-28 | `^2.0` | [Browse](https://github.com/flarchive/ernestdefoe-kiosk/tree/archive/v1.5.0) |
-
-[View all 12 versions](https://github.com/flarchive/ernestdefoe-kiosk/tags)
+| — | — | — | — |
 
 Catalog entry: [packages/ernestdefoe-kiosk.json](https://github.com/flarchive/archive-index/blob/main/packages/ernestdefoe-kiosk.json)
 
